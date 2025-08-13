@@ -67,3 +67,11 @@ Mỗi lần chạy xong, kết quả được ghi vào `reports/` dạng Markdow
 - [ ] Rule-based mangling (best64 tương thích hashcat rules)
 - [ ] Crack 7z / RAR (py7zr, rarfile)
 - [ ] Benchmark: so tốc độ CPU giữa các thuật toán
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
