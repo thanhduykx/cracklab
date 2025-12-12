@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Crack mật khẩu MỞ file PDF (user password) bằng dictionary/mask brute-force.
 
 Cách hoạt động: thử mở PDF bằng pikepdf với từng ứng viên mật khẩu.

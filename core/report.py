@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Ghi report Markdown + HTML vào reports/ với timestamp + tên máy."""
 from __future__ import annotations
 

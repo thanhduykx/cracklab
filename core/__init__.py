@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """CrackLab core — đảm bảo console in được Unicode trên Windows (cp1252/cp65001)."""
 import sys
 

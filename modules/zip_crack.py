@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Crack mật khẩu file ZIP bằng dictionary + rules (thuần stdlib).
 
 Lưu ý: chỉ hỗ trợ ZIP mã hoá ZipCrypto/BZip2 chuẩn mà zipfile đọc được.

@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Tạo file ZIP có mật khẩu để luyện crack.
 
 Dùng pyzipper nếu có (AES, giống WinZip); không có thì nhắc cài.
