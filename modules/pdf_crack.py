@@ -36,8 +36,7 @@ def crack_pdf_user(
     # kiểm tra PDF có thực sự mã hoá user password không
     try:
         with pikepdf.open(p) as probe:
-            enc = probe.encryption
-            if not enc.is_encrypted:
+            if not probe.is_encrypted:
                 print("PDF không mã hoá — không có gì để crack 🙂")
                 return None
             # mở được bằng password rỗng => chỉ có owner password (dùng pdf_unlock)
