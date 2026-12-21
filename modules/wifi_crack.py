@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Crack WiFi WPA/WPA2: wrap aircrack-ng — bắt handshake → chạy wordlist.
 
 Đây là wrapper quanh aircrack-ng (cài riêng, khuyên dùng trong WSL/Kali vì

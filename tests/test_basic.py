@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Test nhanh: core.candidates + zip_crack với file zip tạo tạm."""
 import sys
 import tempfile

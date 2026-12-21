@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Windows offline password reset — trợ giúp + dump hash từ registry hive.
 
 Hai chế độ:

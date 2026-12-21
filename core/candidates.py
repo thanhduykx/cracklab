@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Sinh ứng viên mật khẩu: dictionary + rule + mask.
 
 Cố tình tách khỏi các module crack để tái sử dụng (zip/pdf/wifi cùng dùng).

@@ -1,3 +1,4 @@
+# Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 """Gỡ owner password (khóa quyền sửa/in) của PDF.
 
 Chỉ hoạt động khi PDF không mã hoá "user password" (mật khẩu mở file) —
