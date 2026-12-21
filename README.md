@@ -17,6 +17,7 @@ cracklab/
 ├── modules/
 │   ├── zip_crack.py        # crack ZIP (stdlib zipfile, không cần cài gì)
 │   ├── pdf_unlock.py       # gỡ owner password PDF (pikepdf)
+│   ├── pdf_crack.py        # crack user password PDF bằng brute-force (pikepdf)
 │   ├── win_reset.py        # offline reset Windows: dump/hash + hướng dẫn chntpw
 │   └── wifi_crack.py       # wrap aircrack-ng: bắt handshake → chạy wordlist
 ├── wordlists/
@@ -53,6 +54,7 @@ curl -L -o wordlists/rockyou.txt https://github.com/brannondorsey/naive-hashcat/
 python cli.py                     # menu tương tác
 python -m modules.zip_crack secret.zip wordlists/sample.txt
 python -m modules.pdf_unlock locked.pdf --out unlocked.pdf
+python -m modules.pdf_crack secret.pdf wordlists/rockyou.txt   # mật khẩu MỞ file
 python -m modules.win_reset --scan
 python -m modules.wifi_crack --handshake cap.cap --wordlist wordlists/sample.txt
 ```

@@ -37,8 +37,29 @@ def test_candidates_contains_rules():
     assert "WELCOME" in out
 
 
+def test_pdf_crack_probe():
+    # PDF không mã hoá => trả None với thông báo, không crash
+    from modules.pdf_crack import crack_pdf_user
+    tmp = Path(tempfile.mkdtemp())
+    # tạo PDF đơn giản không mã hoá bằng pikepdf nếu có
+    try:
+        import pikepdf
+        src = tmp / "plain.pdf"
+        src.write_bytes(
+            b"%PDF-1.4\n1 0 obj<</Type/Catalog/Pages 2 0 R>>endobj\n"
+            b"2 0 obj<</Type/Pages/Kids[3 0 R]/Count 1>>endobj\n"
+            b"3 0 obj<</Type/Page/Parent 2 0 R/MediaBox[0 0 100 100]>>endobj\n"
+            b"xref\n0 4\n0000000000 65535 f \n0000000009 00000 n \n0000000052 00000 n \n0000000095 00000 n \n"
+            b"trailer<</Size 4/Root 1 0 R>>\nstartxref\n152\n%%EOF"
+        )
+        assert crack_pdf_user(str(src), "wordlists/sample.txt") is None
+    except ImportError:
+        pass  # không có pikepdf thì bỏ qua
+
+
 if __name__ == "__main__":
     test_mask()
     test_candidates_contains_rules()
     test_zip_crack()
+    test_pdf_crack_probe()
     print("OK — mọi test pass")
