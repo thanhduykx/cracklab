@@ -38,6 +38,15 @@ python cli.py
 Không có gì bắt buộc ngoài Python 3.10+. `pikepdf` chỉ cần cho module PDF;
 `aircrack-ng` chỉ cần cho module WiFi (cài riêng, ví dụ qua WSL hoặc Kali).
 
+**Wordlist rockyou.txt (139MB) không có trong repo** — tải riêng:
+
+```bash
+# Windows PowerShell
+Invoke-WebRequest -Uri "https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt" -OutFile "wordlists\rockyou.txt"
+# Linux/Mac
+curl -L -o wordlists/rockyou.txt https://github.com/brannondorsey/naive-hashcat/releases/download/data/rockyou.txt
+```
+
 ## Cách dùng
 
 ```bash

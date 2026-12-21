@@ -9,3 +9,6 @@ reports/*
 cracked/
 .vscode/
 Thumbs.db
+
+# wordlist lớn tải riêng (139MB, vượt GitHub free limit)
+wordlists/rockyou.txt
