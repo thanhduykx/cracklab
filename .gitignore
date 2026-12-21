@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+reports/*
+!reports/.gitkeep
+*.cap
+*.pcap
+*.pot
+cracked/
+.vscode/
+Thumbs.db

@@ -1,0 +1,3 @@
+# Cốt lõi chỉ cần stdlib. Các module nâng cao cài tuỳ chọn:
+pikepdf>=8.0          # pdf_unlock
+rich>=13.0            # giao diện menu đẹp hơn (tuỳ chọn, thiếu vẫn chạy)
