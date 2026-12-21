@@ -68,6 +68,28 @@ python -m modules.pdf_unlock taiban_khoa.pdf --user matkhaumo
 
 ---
 
+## 2️⃣b Crack mật khẩu MỞ PDF (user password) — brute-force
+
+Khác mục 2️⃣: PDF **không mở được** nếu không có mật khẩu (mọi trình đọc hỏi password).
+
+```powershell
+python -m modules.pdf_crack mat_khoa.pdf wordlists\sample.txt
+# hoặc mạnh hơn:
+python -m modules.pdf_crack mat_khoa.pdf wordlists\rockyou.txt
+```
+
+Biết trước phần đầu mật khẩu? Dùng mask để thu hẹp không gian tìm kiếm:
+
+```powershell
+# vd mật khẩu dạng "Duy@<8 chữ số>": chỉ thử chữ số ở 8 vị trí cuối
+python -m modules.pdf_crack mat_khoa.pdf --mask "Duy@?d?d?d?d?d?d?d?d"
+```
+
+Tốc độ tham khảo: ~50-300 pw/s (pikepdf phải decrypt header mỗi lần thử —
+đắt hơn ZIP nhiều). Mask + wordlist hẹp là bạn chiến lược đúng.
+
+---
+
 ## 3️⃣ Windows offline reset mật khẩu
 
 **Xem hướng dẫn + cách hoạt động (không cần quyền gì):**

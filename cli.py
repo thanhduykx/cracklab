@@ -16,6 +16,7 @@ MODULES = {
     "2": ("Gỡ khóa PDF (owner password)", ["python", "-m", "modules.pdf_unlock"]),
     "3": ("Windows offline reset (hướng dẫn + dump hash)", ["python", "-m", "modules.win_reset"]),
     "4": ("Crack WiFi WPA (aircrack-ng)", ["python", "-m", "modules.wifi_crack"]),
+    "5": ("Crack mật khẩu mở PDF (brute-force)", ["python", "-m", "modules.pdf_crack"]),
 }
 
 BANNER = r"""
@@ -36,6 +37,10 @@ def prompt_args(module: str) -> list[str]:
     if module == "2":
         p = input("File .pdf: ").strip()
         return [p]
+    if module == "5":
+        p = input("File .pdf cần mật khẩu: ").strip()
+        w = input("Wordlist [wordlists/sample.txt]: ").strip() or "wordlists/sample.txt"
+        return [p, w]
     if module == "4":
         cap = input("File .cap handshake: ").strip()
         w = input("Wordlist [wordlists/sample.txt]: ").strip() or "wordlists/sample.txt"
